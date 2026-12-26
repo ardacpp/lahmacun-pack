@@ -1,8 +1,8 @@
 name = "SVC Additions"
-filename = "svcadditions-0.1.0.jar"
+filename = "svcadditions-0.2.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/ardacpp/lahmacun-pack/releases/download/svc-additions-0.1.0/svcadditions-0.1.0.jar"
+url = "https://github.com/ardacpp/lahmacun-pack/releases/download/svc-additions-0.2.0/svcadditions-0.2.0.jar"
 hash-format = "sha256"
-hash = "bb8ac530b20e1fa1a8a96cf18067b66936f5da7f7cf1aae5fea5a1280b926650"
+hash = "280af70d58f914e1564a8be0023a2810e1cecd9bf4d6426ddd0648e4a99f5fd1"

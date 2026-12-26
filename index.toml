@@ -192,7 +192,7 @@ metafile = true
 
 [[files]]
 file = "mods/svc-additions.pw.toml"
-hash = "ea68010b988390917507ddfd8f45f793d0c09930e634b73db9ad7d60d19861dc"
+hash = "536e8e83238b93fbb189d0e186d4b87f77add7e5e6bb9d48ccadf2331a55746c"
 metafile = true
 
 [[files]]
