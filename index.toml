@@ -191,6 +191,11 @@ hash = "acde42a8fb5c6bb52edce15df8998fbdb5d68de8017b7d5dcf3d2e6a84aed660"
 metafile = true
 
 [[files]]
+file = "mods/svc-additions.pw.toml"
+hash = "ea68010b988390917507ddfd8f45f793d0c09930e634b73db9ad7d60d19861dc"
+metafile = true
+
+[[files]]
 file = "mods/toms-storage.pw.toml"
 hash = "bc0c5ffc96724c0abe8d473bdaaa586e9e2b9af773e0943ae815848a12b28eb4"
 metafile = true
