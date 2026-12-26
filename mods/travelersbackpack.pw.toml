@@ -1,13 +1,13 @@
 name = "Traveler's Backpack"
-filename = "travelersbackpack-fabric-26.3-11.4.2.jar"
+filename = "travelersbackpack-fabric-26.3-11.4.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/rlloIFEV/versions/GKDRZQKz/travelersbackpack-fabric-26.3-11.4.2.jar"
+url = "https://cdn.modrinth.com/data/rlloIFEV/versions/3Paj7hsT/travelersbackpack-fabric-26.3-11.4.8.jar"
 hash-format = "sha512"
-hash = "caa7065e2821a7650a7aaaad379b6af646e755d13d1e0b9332b33f997a758f1a11a8fa6fc8369fb3f22298e1d18eb17d31ffa44262bcd776390242825e4ada0f"
+hash = "ae929114fd5afead697dd8cf5a8438bbfe4740a0bc49c1e8021ed6cc1795f1579e310a4a718e709813f1f88c3a497ed8199fd44497fd0e08ff8e1a815cfbbf18"
 
 [update]
 [update.modrinth]
 mod-id = "rlloIFEV"
-version = "GKDRZQKz"
+version = "3Paj7hsT"

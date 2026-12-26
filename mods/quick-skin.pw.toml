@@ -1,13 +1,13 @@
 name = "Quick Skin"
-filename = "Quick Skin - Fabric - 26.3-3.1.1.jar"
+filename = "Quick Skin - Fabric - 26.3-5.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/zAIE84Ch/versions/mdJ0qvBI/Quick%20Skin%20-%20Fabric%20-%2026.3-3.1.1.jar"
+url = "https://cdn.modrinth.com/data/zAIE84Ch/versions/8H5F508B/Quick%20Skin%20-%20Fabric%20-%2026.3-5.1.0.jar"
 hash-format = "sha512"
-hash = "405566beeaf1f80d9644089bac9b323f4bca96c779e3119336c3b17135057a37fd1ef458e16cd3fa1742ebbad0ad6bf110e700ae76dd9e578f24483af1dbde55"
+hash = "c2c0a721efa35dae86bbb230ef5981a0409776e9f71e3463e6e82e0e835d991ec520c7201c139997fc3a23763a1a06f5c8bf299b05bd8cf66efcbe733cb806e7"
 
 [update]
 [update.modrinth]
 mod-id = "zAIE84Ch"
-version = "mdJ0qvBI"
+version = "8H5F508B"
