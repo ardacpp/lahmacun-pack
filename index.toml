@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/anti-xray.pw.toml"
+hash = "a766886445c91931aceaec7d90b5fc0b2572048adf84561a2217e7c4c6422a7b"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "ff675667f4c6924a9eaebc42dc2df5306dc5e8b005e931d9d8b73cebad67d5eb"
 metafile = true
@@ -23,6 +28,11 @@ metafile = true
 [[files]]
 file = "mods/camerapture.pw.toml"
 hash = "635ce056598c02080a0726d4179394dd0c3843486def18e67ed4e53d82fe0ebf"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "404ce7f7d994713540212e8629c81751683f4ec7d0a520666c6e7f5232dadaca"
 metafile = true
 
 [[files]]
@@ -61,6 +71,16 @@ hash = "bcc2fee71fdfe0d65c32796092ad7874d2cec86583a2e69f9785a17ca0df9765"
 metafile = true
 
 [[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "ac8edfb2f6a49d7ba4db8b62c1655453746ac66af0c8de6b17ca4d76001aae83"
+metafile = true
+
+[[files]]
+file = "mods/fallingtree.pw.toml"
+hash = "bfcec51bf4b6de5d9be0b8ab7a887493db28a2e253f843bc23571ed32a59e568"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight-refabricated.pw.toml"
 hash = "62fe727666f123ae0dfcf5b1116e2ee354851df1bf17405f7482d0adaa15be50"
 metafile = true
@@ -86,6 +106,11 @@ hash = "c0bb1e86d5df2eaf51aafaad819f808519aadd20438d651ecd0f5632e940ae6b"
 metafile = true
 
 [[files]]
+file = "mods/grind-enchantments.pw.toml"
+hash = "81f56cf92b832c8dbb90fdee17ade5a4d0df951d916b7315c8f55e471e71b44e"
+metafile = true
+
+[[files]]
 file = "mods/have-a-smoke.pw.toml"
 hash = "4afafb4bf98e517d190c49db134adbeabd002fea58df2488bfd80c76467c36b4"
 metafile = true
@@ -93,6 +118,16 @@ metafile = true
 [[files]]
 file = "mods/immersive-melodies.pw.toml"
 hash = "82306d2d11f030b452ca3af1a2125cc98466a32fe4d120d38a9e3fdf2959d909"
+metafile = true
+
+[[files]]
+file = "mods/invisible-frames-mod.pw.toml"
+hash = "c26b653f07c29cf914355387a97b4372e4d930021fbaa2db7d55f06775624944"
+metafile = true
+
+[[files]]
+file = "mods/invview.pw.toml"
+hash = "172b4657f13d1cbd46918bc7d9bcaa2fb10fd093c218b0e7c99c0ce9b0bd4ef3"
 metafile = true
 
 [[files]]
@@ -116,8 +151,23 @@ hash = "33fd9eb8cdae89c60890927a83b7e4fc03905ab41318eecf538eb9d2cd2da5cc"
 metafile = true
 
 [[files]]
+file = "mods/leash-me-leashable-players.pw.toml"
+hash = "63cdb13416e828fac9e38d12d566cb1929bba4b926227ecc252212af172a3e4f"
+metafile = true
+
+[[files]]
+file = "mods/ledger.pw.toml"
+hash = "264b4030e5717d50ebd215bffeb2e5fa138dc255ed57cbd47f99fd0a69595af3"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "e261f22c7f691acd2d361877e7142f71060d14f3d4cac4110940137c20ce997a"
+metafile = true
+
+[[files]]
+file = "mods/macaws-furniture.pw.toml"
+hash = "5d8eaf5cbdb71cf0feb12abc80b56ceaed54e0fd04263c4373d1260551e29b0c"
 metafile = true
 
 [[files]]
@@ -261,8 +311,18 @@ hash = "52a4b40e5afac13570eb7fc9bb96a923644254bbaac923a70cd64acbe9a872c6"
 metafile = true
 
 [[files]]
+file = "mods/vanish.pw.toml"
+hash = "4862b3f287f741765b5590c8e8a39a5a1c171375d3b1c898d9bf2b44effe997a"
+metafile = true
+
+[[files]]
 file = "mods/vapeaholic-fabric.pw.toml"
 hash = "5d9c48768fa4d3543c675a8fd2828166479f890dbedba6f461292ef9fc161ede"
+metafile = true
+
+[[files]]
+file = "mods/villager-names-serilum.pw.toml"
+hash = "b4a557e5ad7c451c340377db4e784b50ac2affb784cab7f3624d0e6bd8b50231"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Leash Me! | Leashable Players"
+filename = "playerleads-fabric-mc26.3-1.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "272d4d28c5da48933bc81004a05b7abd01d82d60"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9045130
+project-id = 1722409
