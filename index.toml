@@ -36,6 +36,11 @@ hash = "82ebadc241245fcccc57f02a6acf1e02cdbc006a0a47434e5fcc6187b029fe01"
 metafile = true
 
 [[files]]
+file = "mods/dreamdisplays.pw.toml"
+hash = "1b0307b1fda1a82e9ef33a173a9446754d284d63e703918a394ce0f460048e74"
+metafile = true
+
+[[files]]
 file = "mods/emotecraft.pw.toml"
 hash = "bec1701df5ce788b8deccb045d90f26e5524bfd45df481a6295234a2a38c35d8"
 metafile = true
@@ -76,6 +81,21 @@ hash = "3eb12471fce0aadbda432f7fd5ba4e2120e0e0ebbb3663eea756a17ec0254407"
 metafile = true
 
 [[files]]
+file = "mods/frozenlib.pw.toml"
+hash = "c0bb1e86d5df2eaf51aafaad819f808519aadd20438d651ecd0f5632e940ae6b"
+metafile = true
+
+[[files]]
+file = "mods/have-a-smoke.pw.toml"
+hash = "4afafb4bf98e517d190c49db134adbeabd002fea58df2488bfd80c76467c36b4"
+metafile = true
+
+[[files]]
+file = "mods/immersive-melodies.pw.toml"
+hash = "82306d2d11f030b452ca3af1a2125cc98466a32fe4d120d38a9e3fdf2959d909"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "6577d3d37ef8fe58587cb9e79216e2c2b6ffb0b8d78e09ee36d1271e7c97984c"
 metafile = true
@@ -108,6 +128,11 @@ metafile = true
 [[files]]
 file = "mods/modmenu.pw.toml"
 hash = "96af9f932b4186b74202536db0b44e96f77acf71f328a453bb1d6e7cea1c21b4"
+metafile = true
+
+[[files]]
+file = "mods/moving-elevators.pw.toml"
+hash = "439f9d0527ee01d54ae90885c1255a29e7292910dab2839e2675eb87012ac001"
 metafile = true
 
 [[files]]
@@ -171,6 +196,11 @@ hash = "7dce4255d013864163503866db2a902f7071d64ef184c3d40189c1ac9641a7f2"
 metafile = true
 
 [[files]]
+file = "mods/simple-copper-pipes.pw.toml"
+hash = "a9214afb29dfd629846898cedc8be404052ad983e4c2e50e9a93fdade432dbe8"
+metafile = true
+
+[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "7afcf5614a586c30d89923ee14be0b00ad3ab1ca5c29a024f585576850f9b1bb"
 metafile = true
@@ -193,6 +223,16 @@ metafile = true
 [[files]]
 file = "mods/structory.pw.toml"
 hash = "acde42a8fb5c6bb52edce15df8998fbdb5d68de8017b7d5dcf3d2e6a84aed660"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "30520ec5c59d3dca148a45ffe1e59f2795255b6950bf841f5e56fb836fd196b5"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "71f9521c24743c67b99667ffbac23ac9a363e65c427a06ba539ab6cb42750af6"
 metafile = true
 
 [[files]]
@@ -238,4 +278,9 @@ metafile = true
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "db3b950f848ead1b3f253d8c11979b82fd91b36c3e1f1a0193d0f4134cbbd214"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "b8cf7111acc042453d826d6fa7725813ac32b65e7b1d026741323387023159a6"
 metafile = true

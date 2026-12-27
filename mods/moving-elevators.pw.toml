@@ -1,0 +1,13 @@
+name = "Moving Elevators"
+filename = "movingelevators-1.4.14-fabric-mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9KZOe6HD/versions/MfoBSdvE/movingelevators-1.4.14-fabric-mc26.3.jar"
+hash-format = "sha512"
+hash = "ba0a91f3f283f5b5557ae27022bfc6dc51afbb67dc872cd0742de29fe99217960a5ccd60db9d618f4593818d3888955cc7168e7c43514f47f25ae4a08205b520"
+
+[update]
+[update.modrinth]
+mod-id = "9KZOe6HD"
+version = "MfoBSdvE"

@@ -1,0 +1,13 @@
+name = "Have A Smoke"
+filename = "have_a_smoke_mod-fabric-1.0.1+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2UbOLAvc/versions/tc6Jkms2/have_a_smoke_mod-fabric-1.0.1%2B26.3.jar"
+hash-format = "sha512"
+hash = "daa76d2a3c84e4564926d3ed18713a6af127bf7bb0b3e1af19aa86d05659945967825ddedb2ab06f925fc4147dc69908efd58e4bb00d53354cd80ed329744215"
+
+[update]
+[update.modrinth]
+mod-id = "2UbOLAvc"
+version = "tc6Jkms2"
