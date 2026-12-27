@@ -1,8 +1,8 @@
 name = "Lahmacun"
-filename = "lahmacun-mod-0.4.0.jar"
+filename = "lahmacun-mod-0.5.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/ardacpp/lahmacun-pack/releases/download/lahmacun-mod-0.4.0/lahmacun-mod-0.4.0.jar"
+url = "https://github.com/ardacpp/lahmacun-pack/releases/download/lahmacun-mod-0.5.0/lahmacun-mod-0.5.0.jar"
 hash-format = "sha256"
-hash = "440aec6510ed9b800c409a097d77a0278085bb2d61ab8ae48c3dd4a1313f47ff"
+hash = "2a91c0476ec3645bffb2a8b8c7e184d2db34a2475d32f89cd803be1a46708b71"
