@@ -151,8 +151,8 @@ hash = "33fd9eb8cdae89c60890927a83b7e4fc03905ab41318eecf538eb9d2cd2da5cc"
 metafile = true
 
 [[files]]
-file = "mods/leash-me-leashable-players.pw.toml"
-hash = "63cdb13416e828fac9e38d12d566cb1929bba4b926227ecc252212af172a3e4f"
+file = "mods/leashable-players.pw.toml"
+hash = "6c1f70a308228cb4ab2f51120a588fdb5b6df9425a71419dbe2187aac7eb65df"
 metafile = true
 
 [[files]]
