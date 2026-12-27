@@ -151,11 +151,6 @@ hash = "33fd9eb8cdae89c60890927a83b7e4fc03905ab41318eecf538eb9d2cd2da5cc"
 metafile = true
 
 [[files]]
-file = "mods/leashable-players.pw.toml"
-hash = "6c1f70a308228cb4ab2f51120a588fdb5b6df9425a71419dbe2187aac7eb65df"
-metafile = true
-
-[[files]]
 file = "mods/ledger.pw.toml"
 hash = "264b4030e5717d50ebd215bffeb2e5fa138dc255ed57cbd47f99fd0a69595af3"
 metafile = true
