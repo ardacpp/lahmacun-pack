@@ -1,0 +1,13 @@
+name = "Concrete Conversion"
+filename = "concreteconversion-26.3-7.0.0.0-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f8818defdf6048884c86782b7d3c45334f1077b3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8969788
+project-id = 297318

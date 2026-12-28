@@ -41,6 +41,11 @@ hash = "404ce7f7d994713540212e8629c81751683f4ec7d0a520666c6e7f5232dadaca"
 metafile = true
 
 [[files]]
+file = "mods/concrete-conversion.pw.toml"
+hash = "ca39daac619ef828bdeeb36ad468c7311d475e79643c2e1e771ac6014189acd6"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "2fa46b8df6c6de59e8d793d1f3fe6de20f590ad8711b826a2a981680bc9aceb3"
 metafile = true
