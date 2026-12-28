@@ -147,7 +147,7 @@ metafile = true
 
 [[files]]
 file = "mods/lahmacun-mod.pw.toml"
-hash = "33fd9eb8cdae89c60890927a83b7e4fc03905ab41318eecf538eb9d2cd2da5cc"
+hash = "a92869c271208bc392cc7a5aa415a7a5ecc4bf7d601f13177c7cdaa625d6cb9d"
 metafile = true
 
 [[files]]
