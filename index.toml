@@ -36,6 +36,11 @@ hash = "635ce056598c02080a0726d4179394dd0c3843486def18e67ed4e53d82fe0ebf"
 metafile = true
 
 [[files]]
+file = "mods/chunky.pw.toml"
+hash = "ee128c3feb71d5b44cee3d5ad6b833cb8a537d17320ad5b734cb8bfd1a503552"
+metafile = true
+
+[[files]]
 file = "mods/collective.pw.toml"
 hash = "404ce7f7d994713540212e8629c81751683f4ec7d0a520666c6e7f5232dadaca"
 metafile = true
