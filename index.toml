@@ -116,6 +116,11 @@ hash = "4afafb4bf98e517d190c49db134adbeabd002fea58df2488bfd80c76467c36b4"
 metafile = true
 
 [[files]]
+file = "mods/horseman.pw.toml"
+hash = "4d330bed4128661660029cd7ac7bd61cca75faa1bf9dedda9f8b23eb9f85568e"
+metafile = true
+
+[[files]]
 file = "mods/immersive-melodies.pw.toml"
 hash = "82306d2d11f030b452ca3af1a2125cc98466a32fe4d120d38a9e3fdf2959d909"
 metafile = true
@@ -176,6 +181,11 @@ hash = "96af9f932b4186b74202536db0b44e96f77acf71f328a453bb1d6e7cea1c21b4"
 metafile = true
 
 [[files]]
+file = "mods/more-armor-trims.pw.toml"
+hash = "12940aced4500dc39a3c9d54ce63d8701a63cf48788e3a3789c3625f9e833722"
+metafile = true
+
+[[files]]
 file = "mods/moving-elevators.pw.toml"
 hash = "439f9d0527ee01d54ae90885c1255a29e7292910dab2839e2675eb87012ac001"
 metafile = true
@@ -223,6 +233,11 @@ metafile = true
 [[files]]
 file = "mods/quick-skin.pw.toml"
 hash = "e88b9ed7d8f3ff27381b246d1140391c77676fb5493fd300d5e08d64b62a75f1"
+metafile = true
+
+[[files]]
+file = "mods/scholar.pw.toml"
+hash = "746927a5f67bb9d0895a922735a28eec5cadc9e35aa86050f9d0885817f66a88"
 metafile = true
 
 [[files]]
