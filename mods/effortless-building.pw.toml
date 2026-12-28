@@ -1,13 +1,13 @@
 name = "Effortless Building"
-filename = "effortlessbuilding-4.4+26.3.jar"
+filename = "effortlessbuilding-fabric-26.3-4.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/DYtfQEYj/versions/UdnGJtlG/effortlessbuilding-4.4%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/DYtfQEYj/versions/R8eAP63A/effortlessbuilding-fabric-26.3-4.3.jar"
 hash-format = "sha512"
-hash = "76fea70100b6ca51539dfd06d12cc78148f874e37c638c1580c7b3cdd695de8ab43236a97b2982ba11fd121b4f4c74660a9fbb09575dafe2e7bac2c1b24464ab"
+hash = "7dc7e1372295e8d6db140feccda872f0cb746b665b5e1b72d27b7a985c52017851208da50416d855c48ddf6ab729d31037c1d8253f66d3484fd618924a3acb27"
 
 [update]
 [update.modrinth]
 mod-id = "DYtfQEYj"
-version = "UdnGJtlG"
+version = "R8eAP63A"
