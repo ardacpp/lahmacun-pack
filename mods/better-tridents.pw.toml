@@ -1,0 +1,13 @@
+name = "Better Tridents"
+filename = "bettertridents-v26.3.2-mc26.3.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KNUSlHiU/versions/6FImCrL6/bettertridents-v26.3.2-mc26.3.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "c9582658e0d54bfb73c7c6a56077f72964b8fd88b7a0c061e7c33bddcd056f86c8a10737c23eb4e22d7c5b69ec3932549e17ff8eec8999162331aaf0bd4c6921"
+
+[update]
+[update.modrinth]
+mod-id = "KNUSlHiU"
+version = "6FImCrL6"
