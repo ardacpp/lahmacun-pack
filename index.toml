@@ -226,11 +226,6 @@ hash = "7e0af0f249e3a210c7418cf8325e776912dcb7af41a4d8037afbed68e767a281"
 metafile = true
 
 [[files]]
-file = "mods/netherportalfix.pw.toml"
-hash = "367695f84352088f6fd91932c2feae79e88b56f87a58a3ba4ec50310cfb44351"
-metafile = true
-
-[[files]]
 file = "mods/no-chat-reports.pw.toml"
 hash = "5703b6163c4d57419252536c5b9d59d28baf71d33474dff381f05e8229952fe4"
 metafile = true
