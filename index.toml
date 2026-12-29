@@ -166,6 +166,11 @@ hash = "6577d3d37ef8fe58587cb9e79216e2c2b6ffb0b8d78e09ee36d1271e7c97984c"
 metafile = true
 
 [[files]]
+file = "mods/item-collectors.pw.toml"
+hash = "416b6c50f32e2f63c11c164277d6daf77112f186b160862f9b919471b6aff5d0"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "9cfa72325233ca51dcc93aaea522c72a2934374ff913b94ac00103c86f242e87"
 metafile = true
@@ -183,6 +188,11 @@ metafile = true
 [[files]]
 file = "mods/ledger.pw.toml"
 hash = "264b4030e5717d50ebd215bffeb2e5fa138dc255ed57cbd47f99fd0a69595af3"
+metafile = true
+
+[[files]]
+file = "mods/let-there-be-portal-farms.pw.toml"
+hash = "5629e41eeb9ebe2704d7fd7811f05a124542a6a44d55b35c8b471d0ddda43934"
 metafile = true
 
 [[files]]
@@ -293,6 +303,11 @@ metafile = true
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "7afcf5614a586c30d89923ee14be0b00ad3ab1ca5c29a024f585576850f9b1bb"
+metafile = true
+
+[[files]]
+file = "mods/simplevoicechat-broadcast.pw.toml"
+hash = "2adc9ffd4da0cdaa504c3c79fe16305b4d19cf19f31849e64572324ddd0bbc5d"
 metafile = true
 
 [[files]]

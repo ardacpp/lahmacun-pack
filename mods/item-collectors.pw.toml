@@ -1,0 +1,13 @@
+name = "Item Collectors"
+filename = "itemcollectors-1.1.13-fabric-mc26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/y9vDr4Th/versions/18eEVaSA/itemcollectors-1.1.13-fabric-mc26.3.jar"
+hash-format = "sha512"
+hash = "489cbbac8c8669a8a829452c79cac63d099518fd1e45779baf0f2c1f614822f5d22a9a2ee61085e3d26236cc0fd38b052ed1bae202a54dece41f6c528b0c99db"
+
+[update]
+[update.modrinth]
+mod-id = "y9vDr4Th"
+version = "18eEVaSA"

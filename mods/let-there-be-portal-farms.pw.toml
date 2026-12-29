@@ -1,0 +1,13 @@
+name = "Let There Be Portal Farms!"
+filename = "portal-fix-1.0.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/2siB8vuA/versions/LtEO2KTN/portal-fix-1.0.1.jar"
+hash-format = "sha512"
+hash = "abb8b22b25d14f723845ce47c7e2ee1eefaea7b10dda73b96d7c20c109f2fe37a1c58b87a050e1d94474532702b92765cb4910af5eb1b47387c507ceeb217c14"
+
+[update]
+[update.modrinth]
+mod-id = "2siB8vuA"
+version = "LtEO2KTN"
