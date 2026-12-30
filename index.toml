@@ -176,6 +176,11 @@ hash = "9cfa72325233ca51dcc93aaea522c72a2934374ff913b94ac00103c86f242e87"
 metafile = true
 
 [[files]]
+file = "mods/just-hammers.pw.toml"
+hash = "9e6fb22879c45eb62777a0b38bbea652a4aafbe9c7a4888c29ce53be2e14ea78"
+metafile = true
+
+[[files]]
 file = "mods/krypton.pw.toml"
 hash = "4d8432eed6984a86acf6c9f056755b3f9082eb8fcb5b3f37e96498e7871e40c9"
 metafile = true
@@ -228,6 +233,11 @@ metafile = true
 [[files]]
 file = "mods/music-disc-maker.pw.toml"
 hash = "3e62167fe39dae4c62f49bfb8dc87db94f466a2e694458019cbcd34b114001b7"
+metafile = true
+
+[[files]]
+file = "mods/nanite-library.pw.toml"
+hash = "f977874ae10817f5aa05b718f7f55332cf48c345320126fcec31e6766c2100b8"
 metafile = true
 
 [[files]]
